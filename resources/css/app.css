@@ -1,0 +1,4 @@
+/* Memuat lapisan dasar, komponen, dan utilitas dari Tailwind CSS. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
